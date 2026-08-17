@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "离线中文输入法，支持全拼、9 键、笔画、联想与个性化设置"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Kika 输入法设置"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Kika 输入法"
+    },
+    {
+      "name": "permission_clipboard_reason",
+      "value": "仅在用户主动打开剪贴板面板时读取系统剪贴板文本，用于显示和粘贴"
+    }
+  ]
+}
